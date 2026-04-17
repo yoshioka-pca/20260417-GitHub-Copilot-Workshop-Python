@@ -1,0 +1,7 @@
+node_modules/
+dist/
+dist-tsc-node/
+*.tsbuildinfo
+.env
+.env.local
+.DS_Store
